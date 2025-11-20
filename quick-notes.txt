@@ -1,0 +1,5 @@
+
+1. `fgets(string, sizeof(string), stdin);` Use this to capture all text even after space (\0)
+
+2. use strlen(string) to get length, strcpy(to, from) to copy string, strcmp(one, two) to compare 2 strings.
+
